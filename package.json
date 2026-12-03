@@ -1,0 +1,51 @@
+{
+  "name": "vat-gst-calc",
+  "version": "1.0.0",
+  "description": "Zero-dependency VAT/GST calculator with official rates for 9 countries, freelance hourly-rate math, and tax add/remove helpers. Powers getvatcalc.com.",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "exports": {
+    ".": {
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.cjs",
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/index.test.cjs"
+  },
+  "keywords": [
+    "vat",
+    "gst",
+    "vat calculator",
+    "gst calculator",
+    "tax calculator",
+    "freelance rate",
+    "hourly rate",
+    "invoice",
+    "uk vat",
+    "eu vat",
+    "australia gst",
+    "canada gst"
+  ],
+  "homepage": "https://getvatcalc.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wlc1056/vat-gst-calc.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wlc1056/vat-gst-calc/issues"
+  },
+  "license": "MIT",
+  "author": "GetVatCalc <hello@getvatcalc.com> (https://getvatcalc.com)",
+  "engines": {
+    "node": ">=14"
+  }
+}
